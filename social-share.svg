@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042C53"/>
+      <stop offset="100%" stop-color="#073d72"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="6" height="630" fill="#185FA5"/>
+
+  <!-- Large watermark compass rose, right side -->
+  <g transform="translate(970,315) scale(9.5)" opacity="0.1">
+    <polygon points="0,-26 3,-6 11,-11 6,-3 26,0 6,3 11,11 3,6 0,26 -3,6 -11,11 -6,3 -26,0 -6,-3 -11,-11 -3,-6" fill="white"/>
+  </g>
+
+  <!-- Name -->
+  <text x="90" y="185"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="90" font-weight="bold" fill="white">Richard Tso</text>
+
+  <!-- Accent line under name -->
+  <rect x="90" y="205" width="500" height="3" fill="#185FA5"/>
+
+  <!-- Title -->
+  <text x="90" y="262"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30" fill="#5BA4CF" letter-spacing="3">RETIREMENT &amp; PROTECTION PLANNING</text>
+
+  <!-- Tagline -->
+  <text x="90" y="332"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="rgba(255,255,255,0.78)">Helping Southern California families build</text>
+  <text x="90" y="370"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="rgba(255,255,255,0.78)">guaranteed income and lasting protection.</text>
+
+  <!-- Thin rule -->
+  <rect x="90" y="418" width="580" height="1" fill="rgba(255,255,255,0.18)"/>
+
+  <!-- Credentials -->
+  <text x="90" y="460"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="rgba(255,255,255,0.55)">Fiduciary Advisor · Series 7 &amp; 66 · Newport Beach, CA</text>
+
+  <!-- Compass icon + URL -->
+  <g transform="translate(90,548)">
+    <circle cx="0" cy="0" r="20" fill="#185FA5"/>
+    <polygon transform="scale(0.77)" points="0,-26 3,-6 11,-11 6,-3 26,0 6,3 11,11 3,6 0,26 -3,6 -11,11 -6,3 -26,0 -6,-3 -11,-11 -3,-6" fill="white"/>
+    <circle cx="0" cy="0" r="4" fill="#185FA5"/>
+    <circle cx="0" cy="0" r="2.2" fill="white"/>
+  </g>
+  <text x="122" y="555"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="19" fill="rgba(255,255,255,0.38)">retirement-website-flame.vercel.app</text>
+</svg>
