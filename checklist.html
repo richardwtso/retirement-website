@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Retirement Readiness Checklist | Richard Tso</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #2d3748;
+      background: #f0f4f8;
+      -webkit-font-smoothing: antialiased;
+    }
+    :root {
+      --navy:       #042C53;
+      --blue:       #185FA5;
+      --light-blue: #E6F1FB;
+      --border:     #d6e8f8;
+      --text-mid:   #4a5568;
+    }
+
+    /* ─── Print Bar ───────────────────────────────────── */
+    .print-bar {
+      background: var(--navy);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .print-bar-left { display: flex; align-items: center; gap: 12px; }
+    .print-bar a { color: rgba(255,255,255,.5); font-size: 0.82rem; text-decoration: none; display: flex; align-items: center; gap: 5px; }
+    .print-bar a:hover { color: rgba(255,255,255,.8); }
+    .print-bar span { color: rgba(255,255,255,.45); font-size: 0.82rem; }
+    .btn-print {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: background .2s;
+    }
+    .btn-print:hover { background: #1451a0; }
+
+    /* ─── Document ────────────────────────────────────── */
+    .doc {
+      max-width: 800px;
+      margin: 36px auto;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 32px rgba(4,44,83,.12);
+      overflow: hidden;
+    }
+
+    .doc-header {
+      background: var(--navy);
+      padding: 40px 52px 36px;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Subtle compass rose watermark in header */
+    .doc-header::after {
+      content: '';
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 200px;
+      height: 200px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,6 35,26 43,21 38,29 58,32 38,35 43,43 35,38 32,58 29,38 21,43 26,35 6,32 26,29 21,21 29,26' fill='white' opacity='0.06'/%3E%3C/svg%3E") center/contain no-repeat;
+      pointer-events: none;
+    }
+    .doc-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.45);
+      margin-bottom: 10px;
+    }
+    .doc-header h1 {
+      color: #fff;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    .doc-header .subtitle {
+      color: rgba(255,255,255,.62);
+      font-size: 0.92rem;
+      line-height: 1.6;
+      position: relative;
+    }
+    .doc-meta {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .doc-meta span { font-size: 0.78rem; color: rgba(255,255,255,.38); }
+
+    /* ─── Sections ────────────────────────────────────── */
+    .doc-body { padding: 44px 52px; }
+
+    .cl-section { margin-bottom: 38px; }
+    .cl-section:last-child { margin-bottom: 0; }
+
+    .cl-section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--light-blue);
+      margin-bottom: 4px;
+    }
+    .cl-icon {
+      width: 34px;
+      height: 34px;
+      background: var(--light-blue);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .cl-section-header h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .cl-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f0f4f8;
+    }
+    .cl-item:last-child { border-bottom: none; }
+    .checkbox {
+      width: 19px;
+      height: 19px;
+      border: 2px solid #c3d9f0;
+      border-radius: 4px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .cl-item-text {
+      font-size: 0.9rem;
+      color: var(--text-mid);
+      line-height: 1.55;
+    }
+    .cl-item-text strong { color: #2d3748; }
+
+    /* ─── Footer ──────────────────────────────────────── */
+    .doc-footer {
+      background: var(--light-blue);
+      border-top: 1.5px solid var(--border);
+      padding: 24px 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .doc-footer-contact p { font-size: 0.84rem; color: var(--text-mid); line-height: 1.7; }
+    .doc-footer-contact strong { color: var(--navy); }
+    .doc-footer-contact a { color: var(--blue); text-decoration: none; }
+    .doc-footer-cta { text-align: right; }
+    .doc-footer-cta p { font-size: 0.84rem; color: var(--text-mid); margin-bottom: 8px; }
+    .btn-footer-cta {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* ─── Disclaimer ──────────────────────────────────── */
+    .disclaimer {
+      max-width: 800px;
+      margin: 16px auto 48px;
+      font-size: 0.73rem;
+      color: #a0aec0;
+      line-height: 1.65;
+      padding: 0 4px;
+    }
+
+    /* ─── Print Styles ────────────────────────────────── */
+    @media print {
+      body { background: #fff; }
+      .print-bar { display: none !important; }
+      .doc { margin: 0; border-radius: 0; box-shadow: none; max-width: 100%; }
+      .doc-footer-cta { display: none; }
+      .cl-item { break-inside: avoid; }
+      .cl-section { break-inside: avoid; }
+      .disclaimer { margin: 12px 0 0; }
+    }
+
+    @media (max-width: 600px) {
+      .doc-header { padding: 28px 24px; }
+      .doc-body { padding: 28px 24px; }
+      .doc-footer { padding: 20px 24px; flex-direction: column; text-align: center; }
+      .doc-footer-cta { text-align: center; }
+      .print-bar { flex-direction: column; gap: 10px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Print Bar -->
+  <div class="print-bar">
+    <div class="print-bar-left">
+      <a href="resources.html">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+        </svg>
+        Back to Resources
+      </a>
+      <span>·</span>
+      <span>Retirement Readiness Checklist</span>
+    </div>
+    <button class="btn-print" onclick="window.print()">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>
+      </svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <!-- Document -->
+  <div class="doc">
+
+    <!-- Header -->
+    <div class="doc-header">
+      <p class="doc-eyebrow">Richard Tso | Retirement &amp; Protection Planning</p>
+      <h1>Retirement Readiness Checklist</h1>
+      <p class="subtitle">A practical guide to the five areas every pre-retiree should review before leaving work.</p>
+      <div class="doc-meta">
+        <span>100 Bayview Cir, Newport Beach, CA 92660</span>
+        <span>(626) 726-7817</span>
+        <span>CA License No. 4389800</span>
+      </div>
+    </div>
+
+    <!-- Body -->
+    <div class="doc-body">
+
+      <!-- 1. Income & Social Security -->
+      <div class="cl-section">
+        <div class="cl-section-header">
+          <div class="cl-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h2>1 — Income &amp; Social Security</h2>
+        </div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I know my estimated Social Security benefit at ages <strong>62, 67, and 70</strong> and understand the difference</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a strategy for <strong>when to start claiming Social Security</strong> that fits my health and goals</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have identified <strong>all expected income sources</strong> in retirement (Social Security, pension, rental, part-time, etc.)</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have calculated my <strong>monthly retirement income gap</strong> — the difference between income and expenses</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a plan for <strong>Required Minimum Distributions (RMDs)</strong> beginning at age 73</p></div>
+      </div>
+
+      <!-- 2. Healthcare & Long-Term Care -->
+      <div class="cl-section">
+        <div class="cl-section-header">
+          <div class="cl-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h2>2 — Healthcare &amp; Long-Term Care</h2>
+        </div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I understand my <strong>Medicare enrollment windows</strong> — missing them can cause permanent premium penalties</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have compared <strong>Medicare Supplement vs. Medicare Advantage</strong> options for my situation</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have considered the potential <strong>cost of long-term care</strong> (national average: $5,000–$9,000/month)</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a <strong>plan or insurance</strong> in place to cover long-term care expenses — so my family doesn't have to</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">My family knows my <strong>care preferences</strong> and where to find my important documents</p></div>
+      </div>
+
+      <!-- 3. Life Insurance & Protection -->
+      <div class="cl-section">
+        <div class="cl-section-header">
+          <div class="cl-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h2>3 — Life Insurance &amp; Protection</h2>
+        </div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have <strong>reviewed my life insurance coverage</strong> to ensure it still fits my current needs and goals</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">My <strong>beneficiary designations</strong> are up to date on all policies and financial accounts</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">My <strong>surviving spouse or dependents</strong> would be financially secure if I were to pass unexpectedly</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I understand how <strong>permanent life insurance</strong> can serve as a tax-efficient wealth transfer and legacy tool</p></div>
+      </div>
+
+      <!-- 4. Savings & Withdrawal Strategy -->
+      <div class="cl-section">
+        <div class="cl-section-header">
+          <div class="cl-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h2>4 — Savings &amp; Withdrawal Strategy</h2>
+        </div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I understand <strong>how my withdrawals will be taxed</strong> (traditional IRA/401k vs. Roth vs. taxable accounts)</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a <strong>withdrawal order strategy</strong> that minimizes my lifetime tax burden</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have considered how <strong>sequence-of-returns risk</strong> could affect my income if markets drop early in retirement</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have evaluated <strong>guaranteed income options</strong> (annuities, income riders) to protect against market downturns</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a plan to <strong>protect against inflation</strong> eroding my purchasing power over a 20–30 year retirement</p></div>
+      </div>
+
+      <!-- 5. Estate & Legal Documents -->
+      <div class="cl-section">
+        <div class="cl-section-header">
+          <div class="cl-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <h2>5 — Estate &amp; Legal Documents</h2>
+        </div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have an <strong>up-to-date will or living trust</strong> that reflects my current wishes</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a <strong>durable power of attorney</strong> in place in case I become incapacitated</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">I have a <strong>healthcare directive (living will / advance directive)</strong> documenting my care preferences</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">My <strong>beneficiary designations</strong> across all accounts are consistent with my overall estate plan</p></div>
+        <div class="cl-item"><div class="checkbox"></div><p class="cl-item-text">My family knows <strong>where to find important documents</strong> and who to contact in an emergency</p></div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="doc-footer">
+      <div class="doc-footer-contact">
+        <p><strong>Richard Tso</strong> | Retirement &amp; Protection Planning</p>
+        <p>100 Bayview Cir, Newport Beach, CA 92660</p>
+        <p><a href="tel:+16267267817">(626) 726-7817</a> &nbsp;·&nbsp; CA License No. 4389800</p>
+      </div>
+      <div class="doc-footer-cta">
+        <p>Ready to go through this together?</p>
+        <a href="index.html" class="btn-footer-cta">Schedule a Free Consultation →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="disclaimer">This checklist is for educational and informational purposes only. It does not constitute financial, investment, tax, legal, or insurance advice, and should not be relied upon as such. Every individual's situation is unique. Please consult with a qualified financial professional, attorney, and tax advisor before making any financial decisions. Richard Tso is a licensed California insurance agent (CA License No. 4389800) and Investment Advisor Representative.</p>
+
+</body>
+</html>

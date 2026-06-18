@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Free retirement planning tools from Richard Tso — retirement income gap calculator, readiness checklist, and trusted external resources for Southern California families." />
+  <title>Resources | Richard Tso — Retirement &amp; Protection Planning</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #2d3748;
+      line-height: 1.65;
+      font-size: 16px;
+      background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+    :root {
+      --navy:       #042C53;
+      --blue:       #185FA5;
+      --light-blue: #E6F1FB;
+      --border:     #d6e8f8;
+      --text-mid:   #4a5568;
+      --text-light: #718096;
+    }
+
+    /* ─── Nav ─────────────────────────────────────────── */
+    .nav { background: #fff; border-bottom: 1px solid var(--border); box-shadow: 0 1px 8px rgba(4,44,83,.06); }
+    .nav-inner { max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .nav-brand { font-size: 1.07rem; font-weight: 700; color: var(--navy); text-decoration: none; }
+    .nav-brand span { color: var(--blue); font-weight: 500; }
+    .nav-back { font-size: 0.88rem; color: var(--blue); text-decoration: none; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: gap .15s; }
+    .nav-back:hover { gap: 10px; }
+
+    /* ─── Hero ────────────────────────────────────────── */
+    .page-hero { background: var(--navy); padding: 56px 0 52px; text-align: center; }
+    .page-hero h1 { color: #fff; font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 800; margin-bottom: 12px; }
+    .page-hero p { color: rgba(255,255,255,.62); font-size: 1rem; max-width: 520px; margin: 0 auto; line-height: 1.7; }
+
+    /* ─── Layout ──────────────────────────────────────── */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 76px 0; }
+    .section + .section { border-top: 1px solid var(--border); }
+    .section-label { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; color: var(--blue); text-transform: uppercase; margin-bottom: 10px; }
+    .section-title { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 700; color: var(--navy); margin-bottom: 12px; line-height: 1.2; }
+    .section-sub { font-size: 1rem; color: var(--text-mid); max-width: 600px; line-height: 1.75; margin-bottom: 44px; }
+
+    /* ─── Calculator ──────────────────────────────────── */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .calc-inputs {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 2px 18px rgba(4,44,83,.07);
+    }
+    .calc-inputs-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      margin-bottom: 28px;
+    }
+    .field { margin-bottom: 24px; }
+    .field:last-child { margin-bottom: 0; }
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 8px;
+    }
+    .field-hint { font-size: 0.78rem; color: var(--text-light); margin-top: 6px; line-height: 1.5; }
+    .field-hint a { color: var(--blue); }
+    .input-wrap { position: relative; }
+    .input-prefix {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-light);
+      font-weight: 600;
+      font-size: 1rem;
+      pointer-events: none;
+    }
+    .input-wrap input {
+      width: 100%;
+      padding: 13px 14px 13px 28px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 1.05rem;
+      font-family: 'Inter', sans-serif;
+      color: #2d3748;
+      outline: none;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    .input-wrap input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(24,95,165,.1);
+    }
+
+    .calc-results {
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 36px;
+      color: #fff;
+      position: sticky;
+      top: 24px;
+    }
+    .calc-results-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 28px;
+    }
+    .result-block { margin-bottom: 22px; }
+    .result-label { font-size: 0.82rem; color: rgba(255,255,255,.55); margin-bottom: 4px; }
+    .result-value { font-size: 2.1rem; font-weight: 700; line-height: 1.1; }
+    .result-value.has-gap { color: #fbbf24; }
+    .result-value.no-gap  { color: #34d399; }
+    .result-divider { border: none; border-top: 1px solid rgba(255,255,255,.12); margin: 20px 0; }
+    .calc-insight {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .btn-calc-cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 9px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background .2s, transform .15s;
+    }
+    .btn-calc-cta:hover { background: #1451a0; transform: translateY(-1px); }
+    .calc-disclaimer {
+      font-size: 0.76rem;
+      color: var(--text-light);
+      line-height: 1.65;
+      margin-top: 20px;
+      font-style: italic;
+    }
+
+    /* ─── Download Card ───────────────────────────────── */
+    .download-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 56px;
+      align-items: center;
+      background: var(--light-blue);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 48px 52px;
+    }
+    .download-card h3 { font-size: 1.35rem; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+    .download-card > div > p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.75; margin-bottom: 24px; }
+    .checklist-preview { display: flex; flex-direction: column; gap: 9px; margin-bottom: 28px; }
+    .preview-item { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--text-mid); }
+    .preview-box {
+      width: 17px; height: 17px;
+      border: 1.5px solid var(--blue);
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .btn-download {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 13px 28px;
+      border-radius: 9px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background .2s, transform .15s;
+    }
+    .btn-download:hover { background: #063366; transform: translateY(-1px); }
+
+    /* Checklist document icon */
+    .doc-icon {
+      width: 120px;
+      flex-shrink: 0;
+    }
+
+    /* ─── External Links ──────────────────────────────── */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .link-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 30px 26px;
+      text-decoration: none;
+      display: block;
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+    }
+    .link-card:hover {
+      border-color: var(--blue);
+      box-shadow: 0 6px 24px rgba(4,44,83,.1);
+      transform: translateY(-2px);
+    }
+    .link-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+    .link-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 9px; }
+    .link-card p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.65; }
+    .link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin-top: 16px;
+    }
+
+    /* ─── Footer ──────────────────────────────────────── */
+    .footer-simple {
+      background: var(--navy);
+      padding: 24px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,.38);
+    }
+    .footer-simple a { color: rgba(255,255,255,.5); text-decoration: none; margin: 0 8px; }
+    .footer-simple a:hover { color: rgba(255,255,255,.8); }
+
+    /* ─── Responsive ──────────────────────────────────── */
+    @media (max-width: 860px) {
+      .calc-grid { grid-template-columns: 1fr; }
+      .calc-results { position: static; }
+      .links-grid { grid-template-columns: 1fr; }
+      .download-card { grid-template-columns: 1fr; gap: 28px; padding: 32px; }
+      .doc-icon { display: none; }
+    }
+    @media (max-width: 500px) {
+      .section { padding: 52px 0; }
+      .calc-inputs { padding: 24px; }
+      .calc-results { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Richard Tso <span>| Retirement &amp; Protection</span></a>
+      <a href="index.html" class="nav-back">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+        </svg>
+        Back to Home
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="page-hero">
+    <h1>Resources</h1>
+    <p>Free tools and trusted information to help you plan your retirement with clarity and confidence.</p>
+  </div>
+
+  <!-- ── Section 1: Calculator ─────────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Planning Tool</p>
+      <h2 class="section-title">Retirement Income Gap Calculator</h2>
+      <p class="section-sub">See how much income your savings may need to replace in retirement. Adjust the numbers to reflect your situation — the results update instantly.</p>
+
+      <div class="calc-grid">
+
+        <!-- Inputs -->
+        <div class="calc-inputs">
+          <p class="calc-inputs-title">Your Numbers</p>
+
+          <div class="field">
+            <label for="expenses">Monthly expenses in retirement</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="expenses" value="5000" min="0" oninput="calculate()" />
+            </div>
+            <p class="field-hint">Include housing, food, travel, healthcare, utilities, and lifestyle costs.</p>
+          </div>
+
+          <div class="field">
+            <label for="ss-benefit">Expected Social Security benefit</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="ss-benefit" value="2000" min="0" oninput="calculate()" />
+            </div>
+            <p class="field-hint">Check your personalized estimate at <a href="https://www.ssa.gov/myaccount/" target="_blank" rel="noopener">ssa.gov/myaccount</a>.</p>
+          </div>
+
+          <div class="field">
+            <label for="other-income">Other monthly income</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="other-income" value="0" min="0" oninput="calculate()" />
+            </div>
+            <p class="field-hint">Pension, rental income, part-time work, or other guaranteed sources.</p>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="calc-results">
+          <p class="calc-results-title">Your Retirement Income Picture</p>
+
+          <div class="result-block">
+            <p class="result-label">Monthly Income Gap</p>
+            <p class="result-value has-gap" id="r-monthly">$3,000 / mo</p>
+          </div>
+
+          <hr class="result-divider" />
+
+          <div class="result-block">
+            <p class="result-label">Annual Gap</p>
+            <p class="result-value has-gap" id="r-annual">$36,000 / yr</p>
+          </div>
+
+          <hr class="result-divider" />
+
+          <div class="result-block">
+            <p class="result-label">Over 20 Years</p>
+            <p class="result-value has-gap" id="r-20yr">$720,000</p>
+          </div>
+
+          <hr class="result-divider" />
+
+          <p class="calc-insight" id="r-insight">
+            This gap is what your savings and investments will need to cover. Guaranteed income strategies — like fixed annuities or income riders — can bridge this gap so you never have to worry about outliving your money.
+          </p>
+
+          <a href="index.html" class="btn-calc-cta">Let's Build Your Income Plan →</a>
+        </div>
+
+      </div>
+
+      <p class="calc-disclaimer">This calculator is for educational purposes only. It does not account for inflation, taxes, investment returns, or other individual factors, and is not financial advice. Consult a qualified financial professional before making any financial decisions.</p>
+    </div>
+  </section>
+
+  <!-- ── Section 2: Download ───────────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Free Download</p>
+      <h2 class="section-title">Retirement Readiness Checklist</h2>
+      <p class="section-sub">A one-page guide covering the five areas every pre-retiree should review. Print it, check off what's done, and bring it to our first conversation.</p>
+
+      <div class="download-card">
+        <div>
+          <h3>Are you truly ready to retire?</h3>
+          <p>Most people spend more time planning a vacation than planning their retirement. This checklist covers the five areas — income, healthcare, life insurance, savings strategy, and estate documents — that are most commonly overlooked until it's too late.</p>
+
+          <div class="checklist-preview">
+            <div class="preview-item"><div class="preview-box"></div><span>Income &amp; Social Security planning</span></div>
+            <div class="preview-item"><div class="preview-box"></div><span>Healthcare &amp; long-term care coverage</span></div>
+            <div class="preview-item"><div class="preview-box"></div><span>Life insurance &amp; beneficiary review</span></div>
+            <div class="preview-item"><div class="preview-box"></div><span>Savings &amp; withdrawal strategy</span></div>
+            <div class="preview-item"><div class="preview-box"></div><span>Estate &amp; legal documents</span></div>
+          </div>
+
+          <a href="checklist.html" target="_blank" class="btn-download">Open &amp; Print Checklist →</a>
+        </div>
+
+        <!-- Decorative document icon -->
+        <svg class="doc-icon" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="4" width="104" height="142" rx="10" fill="#E6F1FB" stroke="#d6e8f8" stroke-width="1.5"/>
+          <rect x="38" y="0" width="44" height="18" rx="5" fill="#185FA5"/>
+          <!-- rows -->
+          <rect x="26" y="36" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <rect x="26" y="36" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="43" x2="94" y2="43" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="60" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="67" x2="94" y2="67" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="84" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="91" x2="86" y2="91" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="108" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="115" x2="90" y2="115" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="132" width="14" height="6" rx="2" fill="#d6e8f8"/>
+          <rect x="48" y="132" width="40" height="6" rx="2" fill="#d6e8f8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Section 3: External Links ────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Trusted Resources</p>
+      <h2 class="section-title">Official Government &amp; Regulatory Links</h2>
+      <p class="section-sub">These are the official sources I send clients to most often. Bookmark them — they're some of the most useful free tools available to anyone planning for retirement.</p>
+
+      <div class="links-grid">
+
+        <a href="https://www.ssa.gov/" target="_blank" rel="noopener" class="link-card">
+          <p class="link-tag">Social Security</p>
+          <h3>Social Security Administration</h3>
+          <p>Create a my Social Security account to see your personalized benefit estimates at different claiming ages, review your earnings history, and model your options. Knowing your number is the first step in any retirement income plan.</p>
+          <p class="link-arrow">Visit SSA.gov →</p>
+        </a>
+
+        <a href="https://www.medicare.gov/" target="_blank" rel="noopener" class="link-card">
+          <p class="link-tag">Healthcare</p>
+          <h3>Medicare.gov</h3>
+          <p>Compare Medicare Advantage and Supplement plans available in your zip code, learn about enrollment windows, and understand what's covered. Missing your Initial Enrollment Period can result in permanent premium penalties — know your dates.</p>
+          <p class="link-arrow">Visit Medicare.gov →</p>
+        </a>
+
+        <a href="https://www.irs.gov/retirement-plans" target="_blank" rel="noopener" class="link-card">
+          <p class="link-tag">Taxes &amp; Accounts</p>
+          <h3>IRS Retirement Plans</h3>
+          <p>Official IRS guidance on IRAs, 401(k)s, Required Minimum Distributions (RMDs), contribution limits, and the tax rules governing your retirement accounts. A reliable reference before making any withdrawal or contribution decisions.</p>
+          <p class="link-arrow">Visit IRS.gov →</p>
+        </a>
+
+        <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener" class="link-card">
+          <p class="link-tag">Verify Your Advisor</p>
+          <h3>FINRA BrokerCheck</h3>
+          <p>Before working with any financial professional, look them up here. BrokerCheck shows licenses held, registration history, and any disciplinary actions. I encourage every client and prospect to look me up — transparency matters.</p>
+          <p class="link-arrow">Visit BrokerCheck →</p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer-simple">
+    &copy; 2026 Richard Tso. All rights reserved.
+    <a href="index.html">Home</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+  </div>
+
+  <script>
+    function fmt(n) {
+      return '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
+    }
+
+    function calculate() {
+      const expenses = parseFloat(document.getElementById('expenses').value) || 0;
+      const ss       = parseFloat(document.getElementById('ss-benefit').value) || 0;
+      const other    = parseFloat(document.getElementById('other-income').value) || 0;
+
+      const totalIncome = ss + other;
+      const monthlyGap  = expenses - totalIncome;
+      const annualGap   = monthlyGap * 12;
+      const gap20       = annualGap * 20;
+
+      const mEl      = document.getElementById('r-monthly');
+      const aEl      = document.getElementById('r-annual');
+      const y20El    = document.getElementById('r-20yr');
+      const insightEl = document.getElementById('r-insight');
+
+      if (monthlyGap <= 0) {
+        mEl.textContent    = 'No gap';
+        aEl.textContent    = '—';
+        y20El.textContent  = '—';
+        mEl.className = aEl.className = y20El.className = 'result-value no-gap';
+        insightEl.textContent = "Great news — your expected income covers your expenses. Keep in mind this doesn't account for inflation or unexpected healthcare costs. It's still worth having a plan to protect what you've built.";
+      } else {
+        mEl.textContent    = fmt(monthlyGap) + ' / mo';
+        aEl.textContent    = fmt(annualGap) + ' / yr';
+        y20El.textContent  = fmt(gap20);
+        mEl.className = aEl.className = y20El.className = 'result-value has-gap';
+        insightEl.textContent = "This gap is what your savings will need to cover every month. Guaranteed income strategies — like fixed annuities or income riders — can bridge this gap so you never have to worry about outliving your money.";
+      }
+    }
+
+    calculate();
+  </script>
+
+</body>
+</html>
