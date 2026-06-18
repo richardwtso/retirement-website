@@ -40,14 +40,63 @@
     .nav-back:hover { gap: 10px; }
 
     /* ─── Hero ────────────────────────────────────────── */
-    .page-hero { background: var(--navy); padding: 56px 0 52px; text-align: center; }
-    .page-hero h1 { color: #fff; font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 800; margin-bottom: 12px; }
-    .page-hero p { color: rgba(255,255,255,.62); font-size: 1rem; max-width: 520px; margin: 0 auto; line-height: 1.7; }
+    .page-hero { background: var(--navy); padding: 52px 0 48px; text-align: center; }
+    .page-hero h1 { color: #fff; font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 800; margin-bottom: 10px; }
+    .page-hero p { color: rgba(255,255,255,.62); font-size: 1rem; max-width: 500px; margin: 0 auto; line-height: 1.7; }
 
-    /* ─── Layout ──────────────────────────────────────── */
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-    .section { padding: 76px 0; }
-    .section + .section { border-top: 1px solid var(--border); }
+    /* ─── Tabs Nav ────────────────────────────────────── */
+    .tabs-bar {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(4,44,83,.04);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .tabs-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .tabs-inner::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 18px 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-light);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      margin-bottom: -1px;
+      transition: color .15s, border-color .15s;
+    }
+    .tab-btn:hover { color: var(--navy); }
+    .tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--blue);
+    }
+    .tab-btn svg { opacity: .55; transition: opacity .15s; }
+    .tab-btn.active svg, .tab-btn:hover svg { opacity: 1; }
+
+    /* ─── Tab Panels ──────────────────────────────────── */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .panel-body {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
     .section-label { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; color: var(--blue); text-transform: uppercase; margin-bottom: 10px; }
     .section-title { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 700; color: var(--navy); margin-bottom: 12px; line-height: 1.2; }
     .section-sub { font-size: 1rem; color: var(--text-mid); max-width: 600px; line-height: 1.75; margin-bottom: 44px; }
@@ -76,26 +125,11 @@
     }
     .field { margin-bottom: 24px; }
     .field:last-child { margin-bottom: 0; }
-    .field label {
-      display: block;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #2d3748;
-      margin-bottom: 8px;
-    }
+    .field label { display: block; font-size: 0.9rem; font-weight: 600; color: #2d3748; margin-bottom: 8px; }
     .field-hint { font-size: 0.78rem; color: var(--text-light); margin-top: 6px; line-height: 1.5; }
     .field-hint a { color: var(--blue); }
     .input-wrap { position: relative; }
-    .input-prefix {
-      position: absolute;
-      left: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-light);
-      font-weight: 600;
-      font-size: 1rem;
-      pointer-events: none;
-    }
+    .input-prefix { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-light); font-weight: 600; pointer-events: none; }
     .input-wrap input {
       width: 100%;
       padding: 13px 14px 13px 28px;
@@ -107,10 +141,7 @@
       outline: none;
       transition: border-color .15s, box-shadow .15s;
     }
-    .input-wrap input:focus {
-      border-color: var(--blue);
-      box-shadow: 0 0 0 3px rgba(24,95,165,.1);
-    }
+    .input-wrap input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(24,95,165,.1); }
 
     .calc-results {
       background: var(--navy);
@@ -118,28 +149,16 @@
       padding: 36px;
       color: #fff;
       position: sticky;
-      top: 24px;
+      top: 72px;
     }
-    .calc-results-title {
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,.5);
-      margin-bottom: 28px;
-    }
+    .calc-results-title { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,.5); margin-bottom: 28px; }
     .result-block { margin-bottom: 22px; }
     .result-label { font-size: 0.82rem; color: rgba(255,255,255,.55); margin-bottom: 4px; }
     .result-value { font-size: 2.1rem; font-weight: 700; line-height: 1.1; }
     .result-value.has-gap { color: #fbbf24; }
     .result-value.no-gap  { color: #34d399; }
     .result-divider { border: none; border-top: 1px solid rgba(255,255,255,.12); margin: 20px 0; }
-    .calc-insight {
-      font-size: 0.88rem;
-      color: rgba(255,255,255,.65);
-      line-height: 1.7;
-      margin-bottom: 24px;
-    }
+    .calc-insight { font-size: 0.88rem; color: rgba(255,255,255,.65); line-height: 1.7; margin-bottom: 24px; }
     .btn-calc-cta {
       display: block;
       width: 100%;
@@ -154,13 +173,7 @@
       transition: background .2s, transform .15s;
     }
     .btn-calc-cta:hover { background: #1451a0; transform: translateY(-1px); }
-    .calc-disclaimer {
-      font-size: 0.76rem;
-      color: var(--text-light);
-      line-height: 1.65;
-      margin-top: 20px;
-      font-style: italic;
-    }
+    .calc-disclaimer { font-size: 0.76rem; color: var(--text-light); line-height: 1.65; margin-top: 20px; font-style: italic; }
 
     /* ─── Download Card ───────────────────────────────── */
     .download-card {
@@ -177,12 +190,7 @@
     .download-card > div > p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.75; margin-bottom: 24px; }
     .checklist-preview { display: flex; flex-direction: column; gap: 9px; margin-bottom: 28px; }
     .preview-item { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--text-mid); }
-    .preview-box {
-      width: 17px; height: 17px;
-      border: 1.5px solid var(--blue);
-      border-radius: 4px;
-      flex-shrink: 0;
-    }
+    .preview-box { width: 17px; height: 17px; border: 1.5px solid var(--blue); border-radius: 4px; flex-shrink: 0; }
     .btn-download {
       display: inline-block;
       background: var(--navy);
@@ -195,19 +203,10 @@
       transition: background .2s, transform .15s;
     }
     .btn-download:hover { background: #063366; transform: translateY(-1px); }
-
-    /* Checklist document icon */
-    .doc-icon {
-      width: 120px;
-      flex-shrink: 0;
-    }
+    .doc-icon { width: 120px; flex-shrink: 0; }
 
     /* ─── External Links ──────────────────────────────── */
-    .links-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
+    .links-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
     .link-card {
       background: #fff;
       border: 1.5px solid var(--border);
@@ -217,39 +216,85 @@
       display: block;
       transition: border-color .2s, box-shadow .2s, transform .2s;
     }
-    .link-card:hover {
-      border-color: var(--blue);
-      box-shadow: 0 6px 24px rgba(4,44,83,.1);
-      transform: translateY(-2px);
-    }
-    .link-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--blue);
-      margin-bottom: 10px;
-    }
+    .link-card:hover { border-color: var(--blue); box-shadow: 0 6px 24px rgba(4,44,83,.1); transform: translateY(-2px); }
+    .link-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
     .link-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 9px; }
     .link-card p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.65; }
-    .link-arrow {
-      display: inline-flex;
+    .link-arrow { display: inline-flex; align-items: center; gap: 5px; font-size: 0.83rem; font-weight: 600; color: var(--blue); margin-top: 16px; }
+
+    /* ─── Modal ───────────────────────────────────────── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(4,44,83,.6);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 1000;
+      display: flex;
       align-items: center;
-      gap: 5px;
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--blue);
-      margin-top: 16px;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .22s ease;
     }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      padding: 44px 40px 40px;
+      width: 100%;
+      max-width: 498px;
+      position: relative;
+      transform: translateY(22px) scale(.97);
+      transition: transform .24s ease;
+      box-shadow: 0 28px 72px rgba(4,44,83,.26);
+    }
+    .modal-overlay.open .modal { transform: translateY(0) scale(1); }
+    .modal-close {
+      position: absolute;
+      top: 14px; right: 16px;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      line-height: 1;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 5px;
+      transition: color .15s, background .15s;
+    }
+    .modal-close:hover { color: var(--navy); background: var(--light-blue); }
+    .modal h2 { color: var(--navy); font-size: 1.5rem; margin-bottom: 6px; }
+    .modal-sub { color: var(--text-mid); font-size: 0.91rem; margin-bottom: 28px; line-height: 1.5; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #ccdff0;
+      border-radius: 7px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.93rem;
+      color: #2d3748;
+      outline: none;
+      background: #fff;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    .form-group input:focus,
+    .form-group select:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(24,95,165,.12); }
+    .form-group input::placeholder { color: #b0bfce; }
+    .select-wrapper { position: relative; }
+    .select-wrapper::after { content: '▾'; position: absolute; right: 13px; top: 50%; transform: translateY(-50%); color: var(--text-light); pointer-events: none; font-size: 0.82rem; }
+    .form-submit { width: 100%; padding: 14px; font-size: 1rem; margin-top: 8px; font-family: 'Inter', sans-serif; font-weight: 600; background: var(--blue); color: #fff; border: none; border-radius: 9px; cursor: pointer; transition: opacity .2s; }
+    .form-submit:hover { opacity: .9; }
+    .form-note { text-align: center; font-size: 0.77rem; color: var(--text-light); margin-top: 11px; }
 
     /* ─── Footer ──────────────────────────────────────── */
-    .footer-simple {
-      background: var(--navy);
-      padding: 24px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: rgba(255,255,255,.38);
-    }
+    .footer-simple { background: var(--navy); padding: 24px; text-align: center; font-size: 0.78rem; color: rgba(255,255,255,.38); }
     .footer-simple a { color: rgba(255,255,255,.5); text-decoration: none; margin: 0 8px; }
     .footer-simple a:hover { color: rgba(255,255,255,.8); }
 
@@ -262,9 +307,10 @@
       .doc-icon { display: none; }
     }
     @media (max-width: 500px) {
-      .section { padding: 52px 0; }
+      .panel-body { padding: 40px 20px 60px; }
       .calc-inputs { padding: 24px; }
       .calc-results { padding: 24px; }
+      .tab-btn { padding: 16px 18px; font-size: 0.85rem; }
     }
   </style>
 </head>
@@ -274,12 +320,15 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="index.html" class="nav-brand">Richard Tso <span>| Retirement &amp; Protection</span></a>
-      <a href="index.html" class="nav-back">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
-        </svg>
-        Back to Home
-      </a>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <a href="index.html" class="nav-back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+          </svg>
+          Back to Home
+        </a>
+        <a href="#" onclick="openModal(event)" style="background:var(--blue);color:#fff;padding:9px 20px;border-radius:8px;font-size:0.88rem;font-weight:600;text-decoration:none;white-space:nowrap;">Book a Free Call</a>
+      </div>
     </div>
   </nav>
 
@@ -289,16 +338,42 @@
     <p>Free tools and trusted information to help you plan your retirement with clarity and confidence.</p>
   </div>
 
-  <!-- ── Section 1: Calculator ─────────────────────────── -->
-  <section class="section">
-    <div class="container">
+  <!-- Tab Navigation -->
+  <div class="tabs-bar">
+    <div class="tabs-inner">
+
+      <button class="tab-btn active" data-tab="calculator" onclick="switchTab('calculator')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        </svg>
+        Income Gap Calculator
+      </button>
+
+      <button class="tab-btn" data-tab="checklist" onclick="switchTab('checklist')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+        </svg>
+        Retirement Checklist
+      </button>
+
+      <button class="tab-btn" data-tab="links" onclick="switchTab('links')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </svg>
+        Trusted Links
+      </button>
+
+    </div>
+  </div>
+
+  <!-- ── Tab 1: Calculator ─────────────────────────────── -->
+  <div id="tab-calculator" class="tab-panel active">
+    <div class="panel-body">
       <p class="section-label">Planning Tool</p>
       <h2 class="section-title">Retirement Income Gap Calculator</h2>
-      <p class="section-sub">See how much income your savings may need to replace in retirement. Adjust the numbers to reflect your situation — the results update instantly.</p>
+      <p class="section-sub">See how much income your savings may need to replace in retirement. Adjust the numbers below — the results update instantly.</p>
 
       <div class="calc-grid">
-
-        <!-- Inputs -->
         <div class="calc-inputs">
           <p class="calc-inputs-title">Your Numbers</p>
 
@@ -330,7 +405,6 @@
           </div>
         </div>
 
-        <!-- Results -->
         <div class="calc-results">
           <p class="calc-results-title">Your Retirement Income Picture</p>
 
@@ -338,39 +412,33 @@
             <p class="result-label">Monthly Income Gap</p>
             <p class="result-value has-gap" id="r-monthly">$3,000 / mo</p>
           </div>
-
           <hr class="result-divider" />
-
           <div class="result-block">
             <p class="result-label">Annual Gap</p>
             <p class="result-value has-gap" id="r-annual">$36,000 / yr</p>
           </div>
-
           <hr class="result-divider" />
-
           <div class="result-block">
             <p class="result-label">Over 20 Years</p>
             <p class="result-value has-gap" id="r-20yr">$720,000</p>
           </div>
-
           <hr class="result-divider" />
 
           <p class="calc-insight" id="r-insight">
-            This gap is what your savings and investments will need to cover. Guaranteed income strategies — like fixed annuities or income riders — can bridge this gap so you never have to worry about outliving your money.
+            This gap is what your savings will need to cover every month. Guaranteed income strategies — like fixed annuities or income riders — can bridge this gap so you never have to worry about outliving your money.
           </p>
 
-          <a href="index.html" class="btn-calc-cta">Let's Build Your Income Plan →</a>
+          <a href="#" onclick="openModal(event)" class="btn-calc-cta">Let's Build Your Income Plan →</a>
         </div>
-
       </div>
 
       <p class="calc-disclaimer">This calculator is for educational purposes only. It does not account for inflation, taxes, investment returns, or other individual factors, and is not financial advice. Consult a qualified financial professional before making any financial decisions.</p>
     </div>
-  </section>
+  </div>
 
-  <!-- ── Section 2: Download ───────────────────────────── -->
-  <section class="section">
-    <div class="container">
+  <!-- ── Tab 2: Checklist ──────────────────────────────── -->
+  <div id="tab-checklist" class="tab-panel">
+    <div class="panel-body">
       <p class="section-label">Free Download</p>
       <h2 class="section-title">Retirement Readiness Checklist</h2>
       <p class="section-sub">A one-page guide covering the five areas every pre-retiree should review. Print it, check off what's done, and bring it to our first conversation.</p>
@@ -391,30 +459,27 @@
           <a href="checklist.html" target="_blank" class="btn-download">Open &amp; Print Checklist →</a>
         </div>
 
-        <!-- Decorative document icon -->
         <svg class="doc-icon" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="8" y="4" width="104" height="142" rx="10" fill="#E6F1FB" stroke="#d6e8f8" stroke-width="1.5"/>
           <rect x="38" y="0" width="44" height="18" rx="5" fill="#185FA5"/>
-          <!-- rows -->
-          <rect x="26" y="36" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
-          <rect x="26" y="36" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
-          <line x1="48" y1="43" x2="94" y2="43" stroke="#d6e8f8" stroke-width="2"/>
-          <rect x="26" y="60" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
-          <line x1="48" y1="67" x2="94" y2="67" stroke="#d6e8f8" stroke-width="2"/>
-          <rect x="26" y="84" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
-          <line x1="48" y1="91" x2="86" y2="91" stroke="#d6e8f8" stroke-width="2"/>
-          <rect x="26" y="108" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
-          <line x1="48" y1="115" x2="90" y2="115" stroke="#d6e8f8" stroke-width="2"/>
-          <rect x="26" y="132" width="14" height="6" rx="2" fill="#d6e8f8"/>
-          <rect x="48" y="132" width="40" height="6" rx="2" fill="#d6e8f8"/>
+          <rect x="26" y="30" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="37" x2="88" y2="37" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="54" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="61" x2="88" y2="61" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="78" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="85" x2="80" y2="85" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="102" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="109" x2="84" y2="109" stroke="#d6e8f8" stroke-width="2"/>
+          <rect x="26" y="126" width="14" height="14" rx="3" stroke="#185FA5" stroke-width="1.5" fill="none"/>
+          <line x1="48" y1="133" x2="76" y2="133" stroke="#d6e8f8" stroke-width="2"/>
         </svg>
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- ── Section 3: External Links ────────────────────── -->
-  <section class="section">
-    <div class="container">
+  <!-- ── Tab 3: Trusted Links ──────────────────────────── -->
+  <div id="tab-links" class="tab-panel">
+    <div class="panel-body">
       <p class="section-label">Trusted Resources</p>
       <h2 class="section-title">Official Government &amp; Regulatory Links</h2>
       <p class="section-sub">These are the official sources I send clients to most often. Bookmark them — they're some of the most useful free tools available to anyone planning for retirement.</p>
@@ -451,7 +516,7 @@
 
       </div>
     </div>
-  </section>
+  </div>
 
   <!-- Footer -->
   <div class="footer-simple">
@@ -461,42 +526,140 @@
     <a href="terms.html">Terms of Use</a>
   </div>
 
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" id="modalBox">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">&times;</button>
+      <h2 id="modalTitle">Book a Free Call</h2>
+      <p class="modal-sub">Takes 30 seconds. I'll reach out within 24 hours to confirm a time that works for you.</p>
+      <form id="bookingForm" onsubmit="handleFormSubmit(event)" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jane Smith" required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="jane@email.com" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="reason">What brings you here?</label>
+          <div class="select-wrapper">
+            <select id="reason" name="reason" required>
+              <option value="" disabled selected>Select a topic&hellip;</option>
+              <option value="ltc">LTC planning</option>
+              <option value="annuity">Annuity strategy</option>
+              <option value="life">Life insurance review</option>
+              <option value="general">General planning</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">Request My Free Call &rarr;</button>
+        <p class="form-note">Your information is private and never shared.</p>
+      </form>
+    </div>
+  </div>
+
   <script>
+    function switchTab(name) {
+      document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+      document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+      document.getElementById('tab-' + name).classList.add('active');
+      document.querySelector('[data-tab="' + name + '"]').classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     function fmt(n) {
       return '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
     }
 
     function calculate() {
-      const expenses = parseFloat(document.getElementById('expenses').value) || 0;
-      const ss       = parseFloat(document.getElementById('ss-benefit').value) || 0;
-      const other    = parseFloat(document.getElementById('other-income').value) || 0;
+      var expenses = parseFloat(document.getElementById('expenses').value) || 0;
+      var ss       = parseFloat(document.getElementById('ss-benefit').value) || 0;
+      var other    = parseFloat(document.getElementById('other-income').value) || 0;
 
-      const totalIncome = ss + other;
-      const monthlyGap  = expenses - totalIncome;
-      const annualGap   = monthlyGap * 12;
-      const gap20       = annualGap * 20;
+      var totalIncome = ss + other;
+      var monthlyGap  = expenses - totalIncome;
+      var annualGap   = monthlyGap * 12;
+      var gap20       = annualGap * 20;
 
-      const mEl      = document.getElementById('r-monthly');
-      const aEl      = document.getElementById('r-annual');
-      const y20El    = document.getElementById('r-20yr');
-      const insightEl = document.getElementById('r-insight');
+      var mEl      = document.getElementById('r-monthly');
+      var aEl      = document.getElementById('r-annual');
+      var y20El    = document.getElementById('r-20yr');
+      var insightEl = document.getElementById('r-insight');
 
       if (monthlyGap <= 0) {
-        mEl.textContent    = 'No gap';
-        aEl.textContent    = '—';
-        y20El.textContent  = '—';
+        mEl.textContent   = 'No gap';
+        aEl.textContent   = '—';
+        y20El.textContent = '—';
         mEl.className = aEl.className = y20El.className = 'result-value no-gap';
         insightEl.textContent = "Great news — your expected income covers your expenses. Keep in mind this doesn't account for inflation or unexpected healthcare costs. It's still worth having a plan to protect what you've built.";
       } else {
-        mEl.textContent    = fmt(monthlyGap) + ' / mo';
-        aEl.textContent    = fmt(annualGap) + ' / yr';
-        y20El.textContent  = fmt(gap20);
+        mEl.textContent   = fmt(monthlyGap) + ' / mo';
+        aEl.textContent   = fmt(annualGap) + ' / yr';
+        y20El.textContent = fmt(gap20);
         mEl.className = aEl.className = y20El.className = 'result-value has-gap';
         insightEl.textContent = "This gap is what your savings will need to cover every month. Guaranteed income strategies — like fixed annuities or income riders — can bridge this gap so you never have to worry about outliving your money.";
       }
     }
 
     calculate();
+
+    /* ── Modal ─────────────────────────────────────── */
+    var overlay  = document.getElementById('modalOverlay');
+    var closeBtn = document.getElementById('modalClose');
+
+    function openModal(e) {
+      if (e) e.preventDefault();
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('fullName').focus();
+    }
+    function closeModal() {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.addEventListener('click', closeModal);
+    overlay.addEventListener('click', function(e) { if (e.target === overlay) closeModal(); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
+
+    /* ── Form submit → Formspree ────────────────────── */
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      var form = e.target;
+      var btn  = document.getElementById('submitBtn');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+      fetch('https://formspree.io/f/xnjyyeby', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      })
+      .then(function(res) {
+        if (res.ok) {
+          btn.textContent = "Sent! I'll be in touch soon.";
+          btn.style.background = '#1a8a3c';
+          setTimeout(function() {
+            closeModal();
+            form.reset();
+            btn.textContent = 'Request My Free Call →';
+            btn.disabled = false;
+            btn.style.background = '';
+          }, 2400);
+        } else {
+          btn.textContent = 'Something went wrong — please try again.';
+          btn.disabled = false;
+        }
+      })
+      .catch(function() {
+        btn.textContent = 'Something went wrong — please try again.';
+        btn.disabled = false;
+      });
+    }
   </script>
 
 </body>
