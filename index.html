@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Richard Tso helps Southern California families near and in retirement build guaranteed income, protect their assets, and get clear on their plan. Serving LA & Orange County." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Richard Tso" />
+  <meta name="geo.region" content="US-CA" />
+  <meta name="geo.placename" content="Newport Beach, California" />
+
+  <!-- UPDATE THIS URL when you get a custom domain -->
+  <link rel="canonical" href="https://retirement-website-flame.vercel.app/" />
+
+  <!-- Open Graph (LinkedIn, Facebook, iMessage link previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://retirement-website-flame.vercel.app/" />
+  <meta property="og:title" content="Richard Tso | Retirement &amp; Protection Planning" />
+  <meta property="og:description" content="Fiduciary advisor helping Southern California families build guaranteed retirement income, protect their assets, and secure their legacy. Serving LA &amp; Orange County." />
+  <meta property="og:image" content="https://retirement-website-flame.vercel.app/headshot.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Richard Tso | Retirement &amp; Protection Planning" />
+  <meta name="twitter:description" content="Fiduciary advisor helping Southern California families build guaranteed retirement income, protect their assets, and secure their legacy." />
+  <meta name="twitter:image" content="https://retirement-website-flame.vercel.app/headshot.jpg" />
+
+  <title>Richard Tso | Retirement &amp; Protection Planning</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data: helps Google show rich results for local search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "Richard Tso — Retirement & Protection Planning",
+    "description": "Fiduciary retirement and protection planning advisor serving Los Angeles and Orange County, California.",
+    "url": "https://retirement-website-flame.vercel.app/",
+    "telephone": "+16267267817",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Bayview Cir",
+      "addressLocality": "Newport Beach",
+      "addressRegion": "CA",
+      "postalCode": "92660",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.6189,
+      "longitude": -117.9298
+    },
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "areaServed": [
+      { "@type": "City", "name": "Los Angeles" },
+      { "@type": "City", "name": "Newport Beach" },
+      { "@type": "City", "name": "Irvine" },
+      { "@type": "City", "name": "Orange County" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/richard-tso/"
+    ],
+    "image": "https://retirement-website-flame.vercel.app/headshot.jpg"
+  }
+  </script>
+
+  <!-- =====================================================
+       META PIXEL CODE — PASTE YOUR FACEBOOK/META PIXEL
+       SNIPPET BELOW THIS COMMENT AND ABOVE THE CLOSING
+       </head> TAG
+       ===================================================== -->
+
+  <style>
+    /* ─── Reset ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #2d3748;
+      line-height: 1.65;
+      font-size: 16px;
+      background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── Tokens ─────────────────────────────────────── */
+    :root {
+      --navy:       #042C53;
+      --blue:       #185FA5;
+      --light-blue: #E6F1FB;
+      --white:      #FFFFFF;
+      --accent3:    #5BA4CF;
+      --text:       #2d3748;
+      --text-mid:   #4a5568;
+      --text-light: #718096;
+      --border:     #d6e8f8;
+      --shadow:     0 2px 18px rgba(4,44,83,0.09);
+      --radius:     10px;
+    }
+
+    /* ─── Typography ─────────────────────────────────── */
+    h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); font-weight: 800; line-height: 1.15; }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.35rem); font-weight: 700; line-height: 1.2; }
+    h3 { font-size: 1.12rem; font-weight: 600; line-height: 1.3; }
+    p  { color: var(--text-mid); }
+
+    /* ─── Layout ─────────────────────────────────────── */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* ─── Buttons ────────────────────────────────────── */
+    .btn {
+      display: inline-block;
+      padding: 13px 28px;
+      border-radius: 7px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: opacity .18s, transform .18s, box-shadow .18s;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
+    }
+    .btn:hover { opacity: .88; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(4,44,83,.18); }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-white   { background: #fff; color: var(--blue); }
+    .btn-lg      { padding: 16px 38px; font-size: 1.05rem; }
+
+    /* ─── Section scaffolding ────────────────────────── */
+    .section-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+    .section-header       { text-align: center; margin-bottom: 52px; }
+    .section-header h2    { color: var(--navy); margin-bottom: 14px; }
+    .section-header p     { max-width: 560px; margin: 0 auto; font-size: 1.05rem; }
+
+    /* ══════════════════════════════════════════════════
+       TOP BAR
+    ══════════════════════════════════════════════════ */
+    .top-bar {
+      background: var(--navy);
+      padding: 9px 0;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: rgba(255,255,255,.8);
+    }
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .top-bar a { color: rgba(255,255,255,.85); text-decoration: none; }
+    .top-bar a:hover { color: #fff; }
+    .top-bar-phone { display: flex; align-items: center; gap: 7px; }
+    .top-bar-phone svg { flex-shrink: 0; }
+
+    /* ══════════════════════════════════════════════════
+       NAVIGATION
+    ══════════════════════════════════════════════════ */
+    .nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      box-shadow: 0 1px 10px rgba(4,44,83,.06);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .nav-brand {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-brand span { color: var(--blue); font-weight: 500; }
+
+    .nav-menu { display: flex; align-items: center; gap: 0; }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      align-items: center;
+      margin-right: 24px;
+    }
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.91rem;
+      font-weight: 500;
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+      transition: color .15s, border-color .15s;
+    }
+    .nav-links a:hover { color: var(--blue); border-color: var(--blue); }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      margin-left: 8px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 23px;
+      height: 2px;
+      background: var(--navy);
+      margin: 5px 0;
+      border-radius: 2px;
+      transition: .2s;
+    }
+    .nav-links .mobile-cta-li { display: none; }
+
+    /* ══════════════════════════════════════════════════
+       HERO
+    ══════════════════════════════════════════════════ */
+    .hero {
+      background: #fff;
+      padding: 76px 0 88px;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-eyebrow { margin-bottom: 16px; }
+    .hero h1 { color: var(--navy); margin-bottom: 22px; }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--text-mid);
+      margin-bottom: 38px;
+      max-width: 460px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .hero-secondary-link {
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 0.93rem;
+      text-decoration: none;
+      border-bottom: 1.5px solid rgba(24,95,165,.3);
+      padding-bottom: 1px;
+      transition: border-color .15s;
+    }
+    .hero-secondary-link:hover { border-color: var(--blue); }
+
+    .hero-photo-wrap { display: flex; justify-content: center; }
+    .hero-photo {
+      background: var(--light-blue);
+      border-radius: 16px;
+      border: 2px dashed #b8d4f0;
+      aspect-ratio: 4/5;
+      max-width: 400px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+      text-align: center;
+      padding: 36px 28px;
+    }
+    .hero-headshot {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 16px;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
+      box-shadow: 0 8px 40px rgba(4,44,83,.18);
+    }
+
+    /* ══════════════════════════════════════════════════
+       TRUST BAR
+    ══════════════════════════════════════════════════ */
+    .trust-bar {
+      background: var(--navy);
+      padding: 28px 0;
+    }
+    .trust-bar-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+    .trust-icon {
+      width: 42px;
+      height: 42px;
+      background: rgba(255,255,255,.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .trust-label { color: #fff; font-size: 0.88rem; font-weight: 600; }
+    .trust-sub   { color: rgba(255,255,255,.6); font-size: 0.76rem; }
+
+    /* ══════════════════════════════════════════════════
+       PAIN POINTS
+    ══════════════════════════════════════════════════ */
+    .pain-points {
+      background: var(--light-blue);
+      padding: 92px 0;
+    }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .pain-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      box-shadow: var(--shadow);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .pain-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(4,44,83,.13);
+    }
+    .pain-card-icon {
+      width: 46px;
+      height: 46px;
+      background: var(--light-blue);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pain-card h3 { color: var(--navy); margin-bottom: 9px; font-size: 1.02rem; }
+    .pain-card p  { font-size: 0.9rem; line-height: 1.65; }
+
+    /* ══════════════════════════════════════════════════
+       SERVICES
+    ══════════════════════════════════════════════════ */
+    .services { background: #fff; padding: 92px 0; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .service-card {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 36px 28px 32px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform .22s, box-shadow .22s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 36px rgba(4,44,83,.14);
+    }
+    .service-card::before {
+      content: '';
+      display: block;
+      height: 5px;
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+    .service-card.primary::before   { background: var(--navy); }
+    .service-card.secondary::before { background: var(--blue); }
+    .service-card.tertiary::before  { background: var(--accent3); }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .service-card.primary   .service-icon { background: rgba(4,44,83,.07); }
+    .service-card.secondary .service-icon { background: rgba(24,95,165,.08); }
+    .service-card.tertiary  .service-icon { background: rgba(91,164,207,.1); }
+
+    .service-card h3 { color: var(--navy); margin-bottom: 12px; font-size: 1.1rem; }
+    .service-card p  { font-size: 0.91rem; color: var(--text-mid); line-height: 1.68; }
+
+    /* ══════════════════════════════════════════════════
+       HOW IT WORKS
+    ══════════════════════════════════════════════════ */
+    .how-it-works {
+      background: var(--navy);
+      padding: 92px 0;
+    }
+    .how-it-works .section-header h2  { color: #fff; }
+    .how-it-works .section-header p   { color: rgba(255,255,255,.68); }
+    .how-it-works .section-eyebrow    { color: var(--accent3); }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 27px;
+      left: 12.5%;
+      right: 12.5%;
+      height: 2px;
+      background: rgba(255,255,255,.12);
+      z-index: 0;
+    }
+    .step { text-align: center; position: relative; z-index: 1; }
+    .step-num {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 22px;
+      border: 3px solid rgba(255,255,255,.15);
+      box-shadow: 0 0 0 6px rgba(24,95,165,.25);
+    }
+    .step h3 { color: #fff; margin-bottom: 10px; font-size: 1rem; }
+    .step p  { color: rgba(255,255,255,.62); font-size: 0.87rem; }
+
+
+    /* ══════════════════════════════════════════════════
+       CTA BAND
+    ══════════════════════════════════════════════════ */
+    .cta-band { background: var(--blue); padding: 76px 0; text-align: center; }
+    .cta-band h2  { color: #fff; margin-bottom: 16px; }
+    .cta-band p   { color: rgba(255,255,255,.82); font-size: 1.06rem; max-width: 520px; margin: 0 auto 38px; }
+    .cta-band .btn-white:hover { background: var(--light-blue); opacity: 1; }
+
+    /* ══════════════════════════════════════════════════
+       ABOUT
+    ══════════════════════════════════════════════════ */
+    .about { background: #fff; padding: 92px 0; }
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.55fr;
+      gap: 72px;
+      align-items: start;
+    }
+    .about-photo-wrap { position: relative; }
+    .about-photo {
+      width: 100%;
+      border-radius: 16px;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
+      box-shadow: 0 8px 40px rgba(4,44,83,.15);
+    }
+    .about-photo-badge {
+      position: absolute;
+      bottom: -18px;
+      left: 24px;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 10px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 4px 20px rgba(4,44,83,.25);
+    }
+    .about-photo-badge svg { flex-shrink: 0; }
+    .about-badge-text strong { display: block; font-size: 0.88rem; font-weight: 700; }
+    .about-badge-text span   { font-size: 0.75rem; color: rgba(255,255,255,.65); }
+
+    .about-content { padding-top: 4px; }
+    .about-content h2 { color: var(--navy); margin-bottom: 20px; }
+    .about-story { margin-bottom: 28px; }
+    .about-story p { font-size: 1rem; line-height: 1.78; margin-bottom: 16px; }
+    .about-story p:last-child { margin-bottom: 0; }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .about-pillar {
+      background: var(--light-blue);
+      border-radius: 9px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .about-pillar svg { flex-shrink: 0; margin-top: 1px; }
+    .about-pillar strong { display: block; color: var(--navy); font-size: 0.88rem; font-weight: 600; margin-bottom: 2px; }
+    .about-pillar span   { font-size: 0.82rem; color: var(--text-mid); line-height: 1.45; }
+
+    @media (max-width: 900px) {
+      .about-inner          { grid-template-columns: 1fr; gap: 52px; }
+      .about-photo          { max-width: 380px; }
+      .about-photo-wrap     { max-width: 380px; margin: 0 auto; }
+      .about-pillars        { grid-template-columns: 1fr; }
+    }
+
+    /* ══════════════════════════════════════════════════
+       FAQ
+    ══════════════════════════════════════════════════ */
+    .faq { background: var(--light-blue); padding: 92px 0; }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 48px;
+      align-items: start;
+    }
+    .faq-category { margin-bottom: 36px; }
+    .faq-category-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid rgba(24,95,165,.15);
+    }
+    .faq-item {
+      border-bottom: 1px solid rgba(4,44,83,.1);
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 16px 36px 16px 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--navy);
+      cursor: pointer;
+      position: relative;
+      line-height: 1.4;
+      transition: color .15s;
+    }
+    .faq-question:hover { color: var(--blue); }
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: var(--blue);
+      transition: transform .22s ease;
+      line-height: 1;
+    }
+    .faq-item.open .faq-question::after {
+      transform: translateY(-50%) rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease, padding .3s ease;
+    }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-answer p {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.75;
+      padding-bottom: 18px;
+    }
+
+    @media (max-width: 760px) {
+      .faq-grid { grid-template-columns: 1fr; gap: 0; }
+    }
+
+    /* ══════════════════════════════════════════════════
+       MODAL
+    ══════════════════════════════════════════════════ */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(4,44,83,.6);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .22s ease;
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      padding: 44px 40px 40px;
+      width: 100%;
+      max-width: 498px;
+      position: relative;
+      transform: translateY(22px) scale(.97);
+      transition: transform .24s ease;
+      box-shadow: 0 28px 72px rgba(4,44,83,.26);
+    }
+    .modal-overlay.open .modal { transform: translateY(0) scale(1); }
+    .modal-close {
+      position: absolute;
+      top: 14px; right: 16px;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      line-height: 1;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 5px;
+      transition: color .15s, background .15s;
+    }
+    .modal-close:hover { color: var(--navy); background: var(--light-blue); }
+    .modal h2 { color: var(--navy); font-size: 1.5rem; margin-bottom: 6px; }
+    .modal-sub { color: var(--text-mid); font-size: 0.91rem; margin-bottom: 28px; line-height: 1.5; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #ccdff0;
+      border-radius: 7px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.93rem;
+      color: var(--text);
+      outline: none;
+      background: #fff;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(24,95,165,.12);
+    }
+    .form-group input::placeholder { color: #b0bfce; }
+    .select-wrapper { position: relative; }
+    .select-wrapper::after {
+      content: '▾';
+      position: absolute;
+      right: 13px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-light);
+      pointer-events: none;
+      font-size: 0.82rem;
+    }
+    .form-submit { width: 100%; padding: 14px; font-size: 1rem; margin-top: 8px; }
+    .form-submit:hover { transform: none; box-shadow: none; opacity: .9; }
+    .form-note { text-align: center; font-size: 0.77rem; color: var(--text-light); margin-top: 11px; }
+
+    /* ══════════════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════════════ */
+    .footer { background: var(--navy); padding: 60px 0 0; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+    }
+    .footer-col h4 {
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      letter-spacing: 0.02em;
+    }
+    .footer-col p {
+      font-size: 0.84rem;
+      color: rgba(255,255,255,.58);
+      line-height: 1.8;
+    }
+    .footer-col address {
+      font-style: normal;
+      font-size: 0.84rem;
+      color: rgba(255,255,255,.58);
+      line-height: 1.85;
+    }
+    .footer-col address a {
+      color: rgba(255,255,255,.75);
+      text-decoration: none;
+      transition: color .15s;
+    }
+    .footer-col address a:hover { color: #fff; }
+    .footer-social {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 7px;
+      background: rgba(255,255,255,.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .15s;
+    }
+    .footer-social a:hover { background: rgba(255,255,255,.2); }
+    .footer-hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      margin-bottom: 8px;
+    }
+    .footer-hours-row span:first-child { color: rgba(255,255,255,.75); font-weight: 600; }
+    .footer-hours-row span:last-child  { color: rgba(255,255,255,.52); }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a {
+      color: rgba(255,255,255,.58);
+      text-decoration: none;
+      font-size: 0.84rem;
+      transition: color .15s;
+    }
+    .footer-links a:hover { color: #fff; }
+    .footer-disc-bar {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 20px 0;
+    }
+    .footer-disc-bar p {
+      font-size: 0.74rem;
+      color: rgba(255,255,255,.35);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 16px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,.35);
+    }
+    .footer-bottom-links { display: flex; gap: 20px; }
+    .footer-bottom-links a {
+      color: rgba(255,255,255,.35);
+      text-decoration: none;
+      transition: color .15s;
+    }
+    .footer-bottom-links a:hover { color: rgba(255,255,255,.7); }
+
+    @media (max-width: 760px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+    @media (max-width: 500px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+
+
+    /* ══════════════════════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════════════════════ */
+    @media (max-width: 960px) {
+      .hero-inner             { grid-template-columns: 1fr; text-align: center; gap: 44px; }
+      .hero h1                { font-size: clamp(1.8rem, 5vw, 2.8rem); }
+      .hero-sub               { margin: 0 auto 36px; }
+      .hero-actions           { justify-content: center; }
+      .hero-photo             { aspect-ratio: 3/2; max-width: 380px; }
+      .hero-photo-wrap        { justify-content: center; }
+      .trust-bar-inner        { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .pain-grid              { grid-template-columns: 1fr; }
+      .services-grid          { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+      .steps-grid             { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid::before     { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .top-bar-inner          { flex-direction: column; text-align: center; gap: 3px; }
+      .hero                   { padding: 52px 0 60px; }
+      .pain-card              { flex-direction: column; }
+      .steps-grid             { grid-template-columns: 1fr; }
+      .trust-bar-inner        { grid-template-columns: 1fr; gap: 4px; }
+      .cta-band               { padding: 56px 0; }
+      .modal                  { padding: 36px 22px 30px; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0; right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 12px 24px 20px;
+        gap: 0;
+        margin-right: 0;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 10px 28px rgba(4,44,83,.09);
+      }
+      .nav-links.open         { display: flex; }
+      .nav-links li           { border-bottom: 1px solid #f0f4f8; }
+      .nav-links li:last-child { border-bottom: none; }
+      .nav-links a            { display: block; padding: 13px 0; font-size: 1rem; border-bottom: none; }
+      .nav-links .mobile-cta-li { display: block; padding-top: 8px; border-bottom: none; }
+      .nav-links .mobile-cta-li .btn { width: 100%; text-align: center; }
+      .nav-cta                { display: none; }
+      .nav-toggle             { display: flex; flex-direction: column; justify-content: center; }
+    }
+
+    @media (max-width: 400px) {
+      h1 { font-size: 1.75rem; }
+      h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       TOP BAR
+  ══════════════════════════════════════════════════ -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="tel:+16267267817" class="top-bar-phone">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/>
+        </svg>
+        (626) 726-7817
+      </a>
+      <span>Serving Los Angeles &amp; Orange County, CA</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════ -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand">Richard Tso <span>| Retirement &amp; Protection</span></a>
+
+      <div class="nav-menu">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li class="mobile-cta-li">
+            <a href="#" class="btn btn-primary" onclick="openModal(event)">Book a Free Call</a>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-primary nav-cta" onclick="openModal(event)">Book a Free Call</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="section-eyebrow hero-eyebrow">Retirement &amp; Protection Planning</p>
+        <h1>Are you worried about outliving your money?</h1>
+        <p class="hero-sub">I help Southern California families near or in retirement build guaranteed income, protect what they've saved, and finally have a clear plan — not just a collection of accounts.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary btn-lg" onclick="openModal(event)">Book a Free Call</a>
+          <a href="#" class="hero-secondary-link">See how it works &rarr;</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="headshot.jpg" alt="Richard Tso, Retirement &amp; Protection Planning" class="hero-headshot" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       TRUST BAR
+  ══════════════════════════════════════════════════ -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <span class="trust-label">Fiduciary Standard</span>
+          <span class="trust-sub">Series 7 &amp; 66 | RIA</span>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <span class="trust-label">CA Licensed</span>
+          <span class="trust-sub">Life, Annuities &amp; LTC</span>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <span class="trust-label">Serving LA &amp; OC</span>
+          <span class="trust-sub">Los Angeles &amp; Orange County</span>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <span class="trust-label">Response Within 24 hrs</span>
+          <span class="trust-sub">Always accessible</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       PAIN POINTS
+  ══════════════════════════════════════════════════ -->
+  <section class="pain-points">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">You're not alone</p>
+        <h2>Does this sound like you?</h2>
+        <p>These are the conversations I have every week with people who are smart, hardworking — and just not sure what to do next with their money.</p>
+      </div>
+
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <div>
+            <h3>"What if a long-term care event wipes out everything I've saved?"</h3>
+            <p>One extended illness or nursing home stay can drain decades of savings in months. There are strategies that protect against this — most people just don't know they exist.</p>
+          </div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23"/>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <div>
+            <h3>"How do I turn my savings into income I can't outlive?"</h3>
+            <p>Having a large IRA or 401(k) is great — but without a drawdown plan, it's easy to spend too fast or too slow. Guaranteed income changes the equation entirely.</p>
+          </div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>"Is my life insurance still the right fit for where I am today?"</h3>
+            <p>Life insurance needs change. A policy you bought at 40 may be overpaying, the wrong type, or holding cash value you could be putting to better use. It's worth a second look.</p>
+          </div>
+        </div>
+
+        <div class="pain-card">
+          <div class="pain-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <div>
+            <h3>"I don't have a real plan — just a collection of accounts."</h3>
+            <p>A scattered mix of IRAs, old 401(k)s, CDs, and policies isn't a retirement plan. Getting it all mapped out is the first step to knowing where you actually stand.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════════════ -->
+  <section class="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What I help with</p>
+        <h2>Three areas where clarity changes everything</h2>
+        <p>I specialize in the protection and income side of retirement — making sure your income is secure, your assets are shielded, and your coverage still makes sense.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card primary">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#042C53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Long-Term Care Planning</h3>
+          <p>LTC insurance can feel overwhelming — but it doesn't have to be. I help you understand your real risk, compare the right policies, and put a plan in place before it's too late to qualify.</p>
+        </div>
+
+        <div class="service-card secondary">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+              <polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <h3>Annuities &amp; Guaranteed Income</h3>
+          <p>Social Security alone isn't enough. I help clients build a guaranteed income floor using fixed and fixed-indexed annuities — so a baseline is covered no matter what the market does.</p>
+        </div>
+
+        <div class="service-card tertiary">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5BA4CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <h3>Life Insurance Review</h3>
+          <p>When did you last look at your life insurance? I review existing policies to check if they still fit — and whether there's a better structure, lower cost, or smarter way to use the cash value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       HOW IT WORKS
+  ══════════════════════════════════════════════════ -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Simple process</p>
+        <h2>How it works</h2>
+        <p>No jargon, no pressure. Just a clear process from our first conversation to a plan you actually understand.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Book a Call</h3>
+          <p>Schedule a free 30-minute conversation. No prep needed and no obligation — just a real talk.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>We Review Your Situation</h3>
+          <p>We look at your income, accounts, existing coverage, and goals together at your pace.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>You Get a Clear Recommendation</h3>
+          <p>I show you what makes sense for your specific situation — in plain language, no jargon.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>We Put the Plan in Place</h3>
+          <p>If you decide to move forward, I handle all of the details and make the process easy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-inner">
+
+        <div class="about-photo-wrap">
+          <img src="headshot.jpg" alt="Richard Tso" class="about-photo" />
+          <div class="about-photo-badge">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+            <div class="about-badge-text">
+              <strong>US Navy Submarine Veteran</strong>
+              <span>USC Alumni &bull; Serving LA &amp; OC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-eyebrow">About Richard</p>
+          <h2>He came to this work through the people he loves.</h2>
+
+          <div class="about-story">
+            <p>When Richard's father passed away, the life insurance payout covered his mother's expenses for years — and kept his family from having to make impossible decisions during one of the hardest times of their lives. He saw firsthand what the right policy actually means for a family when it matters most. It wasn't a case study. It was real, and it changed how he thought about financial planning entirely.</p>
+            <p>He's also watched people close to him navigate long-term care events — and seen how the presence or absence of a plan made all the difference for the families involved. Those experiences are what brought him to retirement and protection planning. Not a sales pitch. A conviction.</p>
+            <p>Richard doesn't lead with products. He starts by understanding the full picture — your income, your accounts, your coverage, your goals, and what you're genuinely worried about. That holistic view is what separates a real plan from a collection of financial products.</p>
+            <p>He's backed by a team with over 20 years of industry experience, combining that depth of knowledge with a personal commitment to every client he works with in Los Angeles and Orange County.</p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <div>
+                <strong>Navy Veteran</strong>
+                <span>Precision and discipline in everything he does</span>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <div>
+                <strong>Holistic Approach</strong>
+                <span>Full financial picture, not just a product sale</span>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <div>
+                <strong>20+ Years Team Experience</strong>
+                <span>Deep expertise behind every recommendation</span>
+              </div>
+            </div>
+            <div class="about-pillar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <strong>Local to LA &amp; OC</strong>
+                <span>USC alumnus, rooted in Southern California</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-primary" onclick="openModal(event)">Book a Free Call with Richard</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FAQ
+  ══════════════════════════════════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Common questions</p>
+        <h2>Frequently asked questions</h2>
+        <p>Straight answers to the things people ask most before our first conversation.</p>
+      </div>
+
+      <div class="faq-grid">
+
+        <!-- Left column -->
+        <div>
+          <div class="faq-category">
+            <p class="faq-category-label">Working with Richard</p>
+
+            <div class="faq-item">
+              <button class="faq-question">How much does a consultation cost?</button>
+              <div class="faq-answer"><p>Nothing. The first call is completely free — no obligation, no pressure, and no pitch. It's a 30-minute conversation to understand where you are and whether I can genuinely help.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">Are you a fiduciary?</button>
+              <div class="faq-answer"><p>Yes. As an Investment Advisor Representative working through a Registered Investment Advisor (RIA) and holding a Series 66 license, I'm held to a fiduciary standard — meaning I'm legally required to act in your best interest, not just recommend what's suitable. It's one of the most important questions you can ask any financial professional.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">How do you get paid?</button>
+              <div class="faq-answer"><p>For insurance products, I'm compensated by the insurance carrier when a policy is placed — there's no direct fee to you. For investment advisory services through the RIA, fee structures vary and will be clearly disclosed before any engagement. Either way, I'll always be transparent about how I'm paid before we do anything.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">What happens on the first call?</button>
+              <div class="faq-answer"><p>It's a 30-minute conversation — no prep needed. I'll ask about your income, current accounts, existing insurance coverage, and what's keeping you up at night. By the end, you'll have more clarity about where you stand, and I'll know whether I can help and how.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">What if I already have a financial advisor?</button>
+              <div class="faq-answer"><p>That's great — I'm not here to replace anyone. I focus specifically on the protection and income side of retirement: long-term care, annuities, and life insurance. Many advisors don't actively specialize in these areas. If you have a gap in your coverage or want a second opinion, that's exactly where I come in.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-category">
+            <p class="faq-category-label">Long-Term Care</p>
+
+            <div class="faq-item">
+              <button class="faq-question">When is the right time to look into LTC insurance?</button>
+              <div class="faq-answer"><p>Your mid-50s to early 60s is the ideal window. You're still healthy enough to qualify, and premiums are significantly lower than if you wait until your late 60s or beyond. Once a serious health event occurs, it may be too late to qualify at all. Earlier is almost always better.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">What does LTC insurance typically cover?</button>
+              <div class="faq-answer"><p>Most policies cover care received at home, in an assisted living facility, or in a nursing home — including help with daily activities like bathing, dressing, and eating. Some also cover adult day care programs. The benefit amount, elimination period (like a deductible in days), and how long benefits last all vary by policy and are things we'll walk through together.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">How much does LTC insurance cost?</button>
+              <div class="faq-answer"><p>It depends on your age, health, the benefit amount, and the policy structure. A generally healthy person in their mid-50s might pay $1,500–$3,000 per year for solid coverage — but that range varies significantly. The only way to get a real number is to run quotes specific to you, which we can do at no cost.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div>
+          <div class="faq-category">
+            <p class="faq-category-label">Annuities &amp; Income</p>
+
+            <div class="faq-item">
+              <button class="faq-question">What's the difference between a fixed and fixed-indexed annuity?</button>
+              <div class="faq-answer"><p>A fixed annuity pays a guaranteed interest rate — similar to a CD, but typically with better rates and tax-deferred growth. A fixed-indexed annuity ties your growth potential to a market index like the S&amp;P 500, so you can participate in some upside without your principal being at risk if the market drops. Neither is variable — your money isn't directly in the market with either type.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">Can I lose my money in an annuity?</button>
+              <div class="faq-answer"><p>Not with fixed or fixed-indexed annuities — the type I work with. Your principal is protected by the financial strength of the issuing insurance company. They are not FDIC insured like a bank account, but they are backed by highly-rated carriers. There can be surrender charges if you withdraw more than the allowed amount during the surrender period, which is why it's important to structure things properly from day one.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">How does guaranteed income from an annuity work?</button>
+              <div class="faq-answer"><p>You fund the annuity with a lump sum, and in exchange the carrier guarantees a stream of income — either for a set period or for the rest of your life, no matter how long that is. Think of it like building your own pension. It's designed to cover fixed expenses so you never have to worry about running out of money for the basics.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-category">
+            <p class="faq-category-label">Life Insurance</p>
+
+            <div class="faq-item">
+              <button class="faq-question">Do I still need life insurance in retirement?</button>
+              <div class="faq-answer"><p>It depends on your situation. Some people no longer need it — the mortgage is paid off, the kids are grown, and a surviving spouse would be financially fine. Others still benefit from it for income replacement, estate planning, final expenses, or leaving a legacy to children or grandchildren. If you already have a policy, it's worth reviewing whether the structure still makes sense for where you are today.</p></div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">What can I do with the cash value in my life insurance policy?</button>
+              <div class="faq-answer"><p>More than most people realize. Cash value inside a permanent life insurance policy can be accessed tax-advantaged, used as collateral for a policy loan, applied to pay your own premiums so the policy sustains itself, or restructured entirely to better fit your current situation. Many people have been paying into a policy for years without knowing the options available to them.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-category">
+            <p class="faq-category-label">General Planning</p>
+
+            <div class="faq-item">
+              <button class="faq-question">I have a collection of accounts but no real plan. Where do I start?</button>
+              <div class="faq-answer"><p>Start with a conversation. Most people are surprised how much clarity comes from simply mapping everything out in one place — income sources, accounts, existing coverage, and goals. That picture is what separates a real plan from a pile of financial products. The first call costs nothing and you'll leave with more clarity than you came in with.</p></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CTA BAND
+  ══════════════════════════════════════════════════ -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to find out where you actually stand?</h2>
+      <p>A 30-minute call is all it takes to go from uncertain to informed. No cost, no pressure — just clarity.</p>
+      <a href="#" class="btn btn-white btn-lg" onclick="openModal(event)">Book a Free Call</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <address>
+            Richard Tso<br>
+            Statera Independent Solutions<br>
+            100 Bayview Cir<br>
+            Newport Beach, CA 92660<br><br>
+            <a href="tel:+16267267817"><strong style="color:rgba(255,255,255,.8)">Phone:</strong> (626) 726-7817</a>
+          </address>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/richard-tso/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="rgba(255,255,255,.8)">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer-col">
+          <h4>Office Hours</h4>
+          <div class="footer-hours-row"><span>Mon–Fri:</span><span>9:00am – 5:00pm</span></div>
+          <div class="footer-hours-row"><span>Saturday:</span><span>Closed</span></div>
+          <div class="footer-hours-row"><span>Sunday:</span><span>Closed</span></div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#" onclick="openModal(event)">Book a Free Call</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Disclosures -->
+      <div class="footer-disc-bar">
+        <p>
+          CA Insurance License No.: 4389800 &nbsp;&bull;&nbsp; Broker-Dealer: [BROKER-DEALER NAME], Member FINRA/SIPC<br>
+          Securities offered through [Broker-Dealer Name]. Insurance products offered through Richard Tso. This website is for informational purposes only and does not constitute investment, legal, or tax advice. Past performance is not a guarantee of future results.
+        </p>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 Richard Tso. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════
+       MODAL
+  ══════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" id="modalBox">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">&times;</button>
+      <h2 id="modalTitle">Book a Free Call</h2>
+      <p class="modal-sub">Takes 30 seconds. I'll reach out within 24 hours to confirm a time that works for you.</p>
+
+      <form id="bookingForm" onsubmit="handleFormSubmit(event)" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jane Smith" required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="jane@email.com" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="reason">What brings you here?</label>
+          <div class="select-wrapper">
+            <select id="reason" name="reason" required>
+              <option value="" disabled selected>Select a topic&hellip;</option>
+              <option value="ltc">LTC planning</option>
+              <option value="annuity">Annuity strategy</option>
+              <option value="life">Life insurance review</option>
+              <option value="general">General planning</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
+          Request My Free Call &rarr;
+        </button>
+        <p class="form-note">Your information is private and never shared.</p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    /* ── Modal ────────────────────────────────────── */
+    var overlay  = document.getElementById('modalOverlay');
+    var closeBtn = document.getElementById('modalClose');
+
+    function openModal(e) {
+      if (e) e.preventDefault();
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('fullName').focus();
+    }
+
+    function closeModal() {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.addEventListener('click', closeModal);
+    overlay.addEventListener('click', function(e) { if (e.target === overlay) closeModal(); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
+
+    /* ── Form submit → Formspree ──────────────────── */
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      var form = e.target;
+      var btn  = document.getElementById('submitBtn');
+
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      fetch('https://formspree.io/f/xnjyyeby', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      })
+      .then(function(res) {
+        if (res.ok) {
+          btn.textContent = "Sent! I'll be in touch soon.";
+          btn.style.background = '#1a8a3c';
+          setTimeout(function() {
+            closeModal();
+            form.reset();
+            btn.textContent = 'Request My Free Call →';
+            btn.disabled = false;
+            btn.style.background = '';
+          }, 2400);
+        } else {
+          btn.textContent = 'Something went wrong — please try again.';
+          btn.style.background = '#c0392b';
+          btn.disabled = false;
+        }
+      })
+      .catch(function() {
+        btn.textContent = 'Something went wrong — please try again.';
+        btn.style.background = '#c0392b';
+        btn.disabled = false;
+      });
+    }
+
+    /* ── Mobile nav toggle ────────────────────────── */
+    var navToggle = document.getElementById('navToggle');
+    var navLinks  = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', function() {
+      var isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    navLinks.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* ── FAQ accordion ────────────────────────────── */
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.parentElement;
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function(el) {
+          el.classList.remove('open');
+        });
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
